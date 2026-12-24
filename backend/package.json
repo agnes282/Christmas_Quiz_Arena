@@ -1,0 +1,17 @@
+{
+  "name": "christmas-quiz-arena-backend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "REST API for Christmas Quiz Arena",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "check": "node --check server.js && node --check routes/quiz.js && node --check routes/scores.js && node --check models/Score.js && node --check data/questions.js"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "express": "^4.21.2",
+    "mongoose": "^9.13.5"
+  }
+}
