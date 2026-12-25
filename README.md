@@ -157,11 +157,10 @@ The application is deployed on an AWS EC2 instance running Amazon Linux 2023.
 
 ### Live Application
 
-**Application URL:** http://YOUR_EC2_PUBLIC_IP
+**Application URL:** http://16.179.127.226/
 
-**Backend Health Check:** http://YOUR_EC2_PUBLIC_IP/api/health
+**Backend Health Check:** http://16.179.127.226/api/health
 
-Replace `YOUR_EC2_PUBLIC_IP` with the current public IPv4 address of your EC2 instance.
 
 ## ⚙️ CI/CD Using GitHub Actions
 
