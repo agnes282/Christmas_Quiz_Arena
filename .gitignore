@@ -5,3 +5,4 @@ frontend/.vite/
 .env.*
 !.env.example
 npm-debug.log*
+*.pem
