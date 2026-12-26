@@ -83,7 +83,7 @@ function App() {
       <header className="site-header">
         <button className="brand" type="button" onClick={goHome}>
           <span className="brand-icon" aria-hidden="true">✦</span>
-          <span>Christmas Quiz Arena 2026🎄</span>
+          <span>🎄Christmas Quiz Arena 2K26🎄</span>
         </button>
         <button
           className="header-link"
